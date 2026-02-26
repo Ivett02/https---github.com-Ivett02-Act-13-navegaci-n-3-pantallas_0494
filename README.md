@@ -4,7 +4,8 @@ Android
 ---------------------------------------------------------------------------------------------------
 <img width="264" height="465" alt="image" src="https://github.com/user-attachments/assets/d7cf949b-c739-4f8e-8eae-470f101fc069" />
 ---------------------------------------------------------------------------------------------------
-<img width="259" height="474" alt="image" src="https://github.com/user-attachments/assets/09989d32-1326-4ad6-bb0a-6057f867f94a" />
+<img width="427" height="762" alt="image" src="https://github.com/user-attachments/assets/a7b057b2-2462-485e-9433-f7aa67632358" />
+
 
 
 
@@ -17,4 +18,5 @@ Web
 
 ---------------------------------------------------------------------------------------------------
 
-<img width="589" height="687" alt="image" src="https://github.com/user-attachments/assets/77f1a0c0-5cee-4569-8bd3-796ebd11d1fd" />
+<img width="518" height="707" alt="image" src="https://github.com/user-attachments/assets/fc2de468-585b-440c-ba06-4fc4743d6864" />
+
