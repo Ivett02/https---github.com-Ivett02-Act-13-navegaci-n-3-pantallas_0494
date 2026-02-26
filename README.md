@@ -1,16 +1,20 @@
-# myapp
+Android
+-------------------------------------------------------------------------------------------------
+<img width="259" height="471" alt="image" src="https://github.com/user-attachments/assets/25a9c1da-ea94-46fa-b00b-79b658842b87" />
+---------------------------------------------------------------------------------------------------
+<img width="264" height="465" alt="image" src="https://github.com/user-attachments/assets/d7cf949b-c739-4f8e-8eae-470f101fc069" />
+---------------------------------------------------------------------------------------------------
+<img width="259" height="474" alt="image" src="https://github.com/user-attachments/assets/09989d32-1326-4ad6-bb0a-6057f867f94a" />
 
-A new Flutter project.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+Web
+---------------------------------------------------------------------------------------------------
+<img width="615" height="492" alt="image" src="https://github.com/user-attachments/assets/a66256d3-379b-48be-a163-43fd880459b7" />
 
-A few resources to get you started if this is your first Flutter project:
+---------------------------------------------------------------------------------------------------
+<img width="619" height="491" alt="image" src="https://github.com/user-attachments/assets/734a8e08-61b6-4a5c-b2b0-83b9834d9093" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---------------------------------------------------------------------------------------------------
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="589" height="687" alt="image" src="https://github.com/user-attachments/assets/77f1a0c0-5cee-4569-8bd3-796ebd11d1fd" />
